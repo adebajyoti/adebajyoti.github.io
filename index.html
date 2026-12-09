@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Debajyoti Adhya — Senior Project Manager specializing in enterprise technology delivery, cybersecurity, cloud, data governance and transformation.">
+  <title>Debajyoti Adhya | Senior Project Manager</title>
+  <style>
+    :root{--navy:#10243a;--blue:#2563eb;--ink:#172536;--muted:#617184;--pale:#f3f7fb;--line:#dce5ef;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.02em;color:var(--navy);text-decoration:none}
+    .navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#425267;font-size:.92rem;font-weight:600}
+    .navlinks a:hover,.textlink:hover{color:var(--blue)}
+    .menu{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:1rem}
+    .hero{background:radial-gradient(circle at 85% 20%,#294d75 0,transparent 30%),linear-gradient(125deg,#0d2035,#183b5c);color:#fff;padding:94px 0 88px}
+    .eyebrow{color:#9fc3ff;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800}
+    h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;letter-spacing:-.045em;margin:16px 0 18px;max-width:850px}
+    .hero p{font-size:1.16rem;color:#d6e2ef;max-width:760px;margin:0 0 30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:750;text-decoration:none;border:1px solid transparent}
+    .primary{background:#fff;color:var(--navy)}.secondary{border-color:#8ba7c3;color:#fff}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 12px 35px rgba(15,35,55,.07)}
+    .stat strong{display:block;color:var(--navy);font-size:1.6rem;line-height:1.2}.stat span{font-size:.88rem;color:var(--muted)}
+    section{padding:78px 0}.section-head{max-width:720px;margin-bottom:30px}
+    .kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}
+    h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.035em;color:var(--navy);margin:9px 0 12px}
+    .lead{color:var(--muted);font-size:1.05rem;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:42px;align-items:start}
+    .panel{background:var(--pale);border:1px solid var(--line);border-radius:16px;padding:25px}
+    .panel h3{margin:0 0 13px;color:var(--navy)}
+    .chips{display:flex;flex-wrap:wrap;gap:9px}.chip{background:#e8f0fb;color:#294c73;padding:7px 11px;border-radius:99px;font-size:.86rem;font-weight:650}
+    .expertise{background:var(--pale)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:23px}
+    .card .num{font-size:.76rem;color:var(--blue);font-weight:850;letter-spacing:.1em}
+    .card h3{margin:8px 0;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .timeline{border-left:2px solid #cbd9e8;margin-left:8px;padding-left:28px;display:grid;gap:25px}
+    .role{position:relative;padding:0 0 8px}.role:before{content:"";position:absolute;left:-36px;top:7px;width:13px;height:13px;background:var(--blue);border:3px solid white;border-radius:50%;box-shadow:0 0 0 1px #b8cbe0}
+    .role-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .role h3{margin:0;color:var(--navy);font-size:1.15rem}.company{font-weight:700;color:#40566d}
+    .date{color:var(--blue);font-size:.9rem;font-weight:750}.role p{color:var(--muted);margin:7px 0 0}
+    .role ul{color:#526477;margin:9px 0 0;padding-left:19px}.role li{margin:4px 0}
+    .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .cert{border:1px solid var(--line);border-radius:11px;padding:14px 16px;font-weight:650;color:#334b63;background:#fff}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .edu{padding:19px;border:1px solid var(--line);border-radius:13px}.edu strong{display:block;color:var(--navy)}
+    .contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .lead{color:#c8d7e6}
+    .contact-row{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+    footer{padding:23px 0;color:#718094;font-size:.86rem;border-top:1px solid #29425b;background:#0b1a2a}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:69px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.stats{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr 1fr}}
+    @media(max-width:540px){.hero{padding:70px 0 65px}.stats{margin-top:-22px}.cards,.certs,.education{grid-template-columns:1fr}section{padding:60px 0}.stat{padding:15px}.stat strong{font-size:1.35rem}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#top">DEBAJYOTI ADHYA</a>
+    <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
+    <div class="navlinks">
+      <a href="#about">Profile</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Senior Project Manager · Technology & Transformation</div>
+      <h1>Turning complex technology programmes into measurable outcomes.</h1>
+      <p>14+ years leading enterprise technology delivery across banking, financial services, cloud platforms, data governance, cybersecurity and business transformation.</p>
+      <div class="actions">
+        <a class="btn primary" href="#experience">Explore experience</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap stats" aria-label="Career highlights">
+    <div class="stat"><strong>14+ years</strong><span>Technology project delivery</span></div>
+    <div class="stat"><strong>$6.5M</strong><span>Programme budget managed at RBC Capital Markets</span></div>
+    <div class="stat"><strong>20+ apps</strong><span>Coordinated release ecosystem</span></div>
+    <div class="stat"><strong>32%</strong><span>Improvement in delivery predictability</span></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="kicker">Professional profile</div>
+        <h2>Delivery leadership grounded in governance, collaboration and execution.</h2>
+        <p class="lead">Based in Oshawa, Ontario, Debajyoti is a senior technology project manager with experience guiding complex initiatives in highly regulated financial-services environments. He brings together business stakeholders, architecture, engineering, security, risk and operations teams to turn strategic priorities into controlled delivery plans.</p>
+        <p class="lead" style="margin-top:15px">His work spans cloud modernization, enterprise data platforms, identity and access governance, cybersecurity risk, regulatory controls, vendor management and executive reporting.</p>
+      </div>
+      <aside class="panel">
+        <h3>Core capabilities</h3>
+        <div class="chips">
+          <span class="chip">Programme & project delivery</span><span class="chip">Cybersecurity & risk</span><span class="chip">Cloud transformation</span><span class="chip">Data governance</span><span class="chip">Executive reporting</span><span class="chip">Agile / SAFe</span><span class="chip">Vendor governance</span><span class="chip">Budget management</span><span class="chip">Stakeholder leadership</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="expertise" class="expertise">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Areas of expertise</div><h2>Connecting strategy, technology and delivery.</h2><p class="lead">A practical blend of programme governance, technical delivery coordination and risk-aware execution.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / DELIVERY</div><h3>Enterprise programme leadership</h3><p>Integrated plans, roadmaps, RAID governance, financial forecasting, capacity planning, release sequencing and steering committee reporting.</p></article>
+        <article class="card"><div class="num">02 / SECURITY</div><h3>Cybersecurity & risk governance</h3><p>Security reviews, control validation, remediation tracking, audit evidence, access governance and operational readiness across regulated environments.</p></article>
+        <article class="card"><div class="num">03 / CLOUD</div><h3>Cloud & data transformation</h3><p>Azure cloud platforms, data products, data pipelines, enterprise architecture alignment and cloud governance.</p></article>
+        <article class="card"><div class="num">04 / FINANCIAL SERVICES</div><h3>Banking technology delivery</h3><p>Experience supporting enterprise initiatives at RBC, TD Bank and Scotiabank across finance, data, AML/KYC, fraud and core banking domains.</p></article>
+        <article class="card"><div class="num">05 / GOVERNANCE</div><h3>PMO & portfolio controls</h3><p>Standardized project charters, integrated schedules, RAID logs, resource forecasts, dashboards, intake controls and stage gates.</p></article>
+        <article class="card"><div class="num">06 / PEOPLE</div><h3>Cross-functional leadership</h3><p>Alignment across business, architecture, security, infrastructure, engineering, compliance, vendors and globally distributed teams.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Career history</div><h2>Selected professional experience.</h2><p class="lead">Enterprise delivery roles across Canadian financial institutions and global technology environments.</p></div>
+      <div class="timeline">
+        <article class="role">
+          <div class="role-top"><div><h3>Senior Project Manager</h3><div class="company">RBC Capital Markets · Contract</div></div><div class="date">Sep 2025 – Present</div></div>
+          <p>Leading Finance IT product development and cloud transformation initiatives, with enterprise architecture, security, infrastructure and global delivery partners.</p>
+          <ul><li>Managing a $6.5M programme budget, financial forecasts, vendor governance and resource capacity.</li><li>Coordinating release cycles across 20+ interconnected applications, data pipelines and trading systems.</li><li>Established PMO governance in Jira and Confluence; improved delivery predictability by 32%.</li></ul>
+        </article>
+        <article class="role">
+          <div class="role-top"><div><h3>Senior Project Manager</h3><div class="company">TD Bank · Contract</div></div><div class="date">Jan 2025 – Sep 2025</div></div>
+          <p>Led Data-as-a-Service cloud platform initiatives using SAFe, Scrum and Kanban, aligning delivery with Azure cloud governance and enterprise security controls.</p>
+          <ul><li>Delivered a 23% efficiency improvement and reduced data-access onboarding timelines by 40%.</li><li>Coordinated Cloud Security, Data Security, Enterprise Architecture and Risk stakeholders.</li></ul>
+        </article>
+        <article class="role">
+          <div class="role-top"><div><h3>Senior Project Manager</h3><div class="company">MIR Digital Solutions</div></div><div class="date">Feb 2023 – Dec 2024</div></div>
+          <p>Directed Dynamics 365, ServiceNow, VMware cloud migration and CRM modernization initiatives for multiple end clients.</p>
+          <ul><li>Led cross-functional Agile teams and established PMO roadmaps, integrated plans, RACI matrices and executive dashboards.</li><li>Oversaw AI/ML-enabled ServiceNow Virtual Agent implementation and enterprise workflow initiatives.</li></ul>
+        </article>
+        <article class="role">
+          <div class="role-top"><div><h3>Senior Project Manager</h3><div class="company">Scotiabank · Vendor partner: Tech Mahindra</div></div><div class="date">Jun 2022 – Feb 2023</div></div>
+          <p>Led a $5M enterprise cloud implementation supporting AML/KYC, fraud and core banking applications.</p>
+          <ul><li>Managed delivery across 38 team members, including cloud, application, security and compliance workstreams.</li><li>Directed data migration, integration and ETL initiatives in Microsoft Azure.</li></ul>
+        </article>
+        <article class="role">
+          <div class="role-top"><div><h3>Senior Project Manager</h3><div class="company">Royal Bank of Canada · Vendor partner: TCS</div></div><div class="date">Sep 2017 – Jun 2022</div></div>
+          <p>Led enterprise data governance and digital product initiatives, including modernization of the RBC Collibra Data Governance platform.</p>
+          <ul><li>Managed a $7.5M, 15-month programme and coordinated a 40-member cross-functional team.</li><li>Directed a separate $5M enterprise programme involving 75 team members, achieving 95% KPI performance and 92% customer satisfaction.</li><li>Partnered with Information Security, Risk and Compliance on data protection, access governance and audit readiness.</li></ul>
+        </article>
+        <article class="role">
+          <div class="role-top"><div><h3>Project Manager</h3><div class="company">Danieli</div></div><div class="date">Jun 2011 – Aug 2017</div></div>
+          <p>Managed enterprise software development and IoT automation projects for clients across Asia and Europe, coordinating engineering, development, operations and business teams.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials" class="expertise">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Credentials</div><h2>Certifications & education.</h2></div>
+      <div class="certs">
+        <div class="cert">PMP® · PMI</div><div class="cert">PMI-ACP® · PMI</div><div class="cert">PSM I · Scrum.org</div>
+        <div class="cert">PSPO I · Scrum.org</div><div class="cert">SAFe Advanced Scrum Master</div><div class="cert">ITIL v4 · Axelos</div>
+        <div class="cert">ICP-ACC · ICAgile</div><div class="cert">Microsoft Azure · AZ-900, AZ-104, AZ-304 / AZ-305</div><div class="cert">Certified in Cybersecurity · ISC2</div>
+        <div class="cert">Google Project Management</div><div class="cert">Lean Six Sigma · Green / Yellow / White Belt</div><div class="cert">Oracle Certified Foundations Associate</div>
+      </div>
+      <div style="height:28px"></div>
+      <div class="education">
+        <div class="edu"><strong>Bachelor of Technology</strong><span>Instrumentation & Electronics Engineering · 2007–2010</span></div>
+        <div class="edu"><strong>Bachelor of Science</strong><span>Physics · 2004–2007</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-row">
+      <div><div class="kicker">Let’s connect</div><h2>Have a complex delivery challenge?</h2><p class="lead">Connect with Debajyoti to discuss programme delivery, technology transformation and project leadership opportunities.</p></div>
+      <a class="btn primary" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Debajyoti Adhya. All rights reserved.</span><span>Oshawa, Ontario, Canada</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
