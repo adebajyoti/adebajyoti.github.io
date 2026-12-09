@@ -1,38 +1,17 @@
-# Debajyoti Adhya — Freelance and Coaching Portfolio
+DEBAJYOTI ADHYA - ANIMATED WEBSITE UPDATE
 
-This package contains:
-- `index.html` — responsive portfolio website
-- `debajyoti-profile.jpg` — profile photograph used by the website
+Files:
+- index.html: complete responsive website
+- debajyoti-profile.jpg: profile image used by the homepage
 
-## Included sections
-- Professional profile and career highlights
-- Upwork profile metrics and link
-- Freelance IT project delivery services
-- Training, tutoring and certification coaching
-- English, Bengali and Hindi language availability
-- Embedded Vimeo video introduction
-- Preply booking link
-- Tools, work approach, career history and credentials
+Preview:
+Open index.html in a web browser. Keep the profile image in the same folder.
 
-## Publish the update to GitHub Pages
-1. Extract this ZIP file.
-2. Open your existing GitHub Pages repository.
-3. Upload `index.html` and `debajyoti-profile.jpg` to the repository root, replacing the existing files.
-4. Commit the changes.
-5. Refresh your published website after GitHub Pages finishes deploying.
+GitHub Pages deployment:
+1. Extract this ZIP.
+2. Upload index.html and debajyoti-profile.jpg to the root of the GitHub repository that publishes adebajyoti.github.io.
+3. Commit the changes to the publishing branch (commonly main).
+4. Allow GitHub Pages a few minutes to publish the update.
 
-The video is embedded from the supplied Vimeo URL. The Preply link is the booking link shown on the Vimeo page. The $20 per lesson rate is labelled as the amount visible in the supplied profile screenshot and may change on Preply.
-
-
-## Udemy instructor portfolio update
-The website now includes a dedicated Udemy section with the instructor metrics and five course titles/ratings shown in the screenshots supplied on December 8, 2026. The Udemy call-to-action opens a Udemy search for the instructor name because a direct instructor-profile URL was not supplied. The lifetime earnings figure from the screenshot is intentionally not displayed publicly.
-
-
-## Customer booking and service links
-The site now has a dedicated “Work with me” section with direct customer links to:
-- Upwork — freelance project delivery and consulting
-- Preply — trial lessons and coaching
-- Udemy — instructor profile and courses
-- LinkedIn — professional networking
-- Topmate — 1:1 consultations and mentoring
-These links are also repeated in the contact section for easy access.
+The client carousel uses animated, text-based brand wordmarks rather than official logo artwork files. The website includes a note that the client names are shown as professional experience context and do not imply endorsement.
+The Vimeo introduction is embedded from the supplied Vimeo URL. The five service/profile buttons link to the URLs supplied by the website owner.
