@@ -491,14 +491,14 @@
 (function(){
  const companies=[
  {name:"Jumio",domain:"jumio.com",url:"https://www.jumio.com/"},
- {name:"ICG Automation",domain:"icgautomation.com",url:"https://icgautomation.com/"},
+ {name:"ICG Automation",domain:"icgautomation.com",url:"https://icgautomation.com/",image:"assets/icg-automation-logo.jpeg"},
  {name:"TCS",domain:"tcs.com",url:"https://www.tcs.com/"},
  {name:"RBC",domain:"rbc.com",url:"https://www.rbc.com/"},
  {name:"Scotiabank",domain:"scotiabank.com",url:"https://www.scotiabank.com/"},
  {name:"TD Bank",domain:"td.com",url:"https://www.td.com/"},
  {name:"TM Forum",domain:"tmforum.org",url:"https://www.tmforum.org/"},
- {name:"MIR Digital Solutions",domain:null,url:null},
- {name:"Woodgreens",domain:null,url:null},
+ {name:"MIR Digital Solutions",domain:null,url:null,image:"assets/mir-digital-solutions-logo.jpeg"},
+ {name:"Woodgreens",domain:null,url:null,image:"assets/woodgreen-logo.png"},
  {name:"Wash Laundry",domain:null,url:null},
  {name:"PrePayNations",domain:"prepaynation.com",url:"https://www.prepaynation.com/"},
  {name:"Danieli",domain:"danieli.com",url:"https://www.danieli.com/"},
@@ -516,9 +516,12 @@
    if(c.url){card.href=c.url;card.target="_blank";card.rel="noopener noreferrer";card.setAttribute("aria-label","Visit official website of "+c.name);}
    else card.setAttribute("aria-label",c.name+" — website link not verified");
    const logo=document.createElement("span");logo.className="client-orbit-logo";
-   if(c.domain){
-    const img=document.createElement("img");img.src="https://www.google.com/s2/favicons?domain="+encodeURIComponent(c.domain)+"&sz=128";img.alt=c.name+" logo";img.loading="lazy";
-    img.onerror=function(){logo.textContent=c.name.split(/\\s+/).map(x=>x[0]).join("").slice(0,3);};logo.appendChild(img);
+   if(c.image || c.domain){
+    const img=document.createElement("img");
+    img.src=c.image || ("https://www.google.com/s2/favicons?domain="+encodeURIComponent(c.domain)+"&sz=128");
+    img.alt=c.name+" logo";img.loading="lazy";
+    img.onerror=function(){logo.textContent=c.name.split(/\\s+/).map(x=>x[0]).join("").slice(0,3);};
+    logo.appendChild(img);
    }else logo.textContent=c.name.split(/\\s+/).map(x=>x[0]).join("").slice(0,3);
    const name=document.createElement("span");name.className="client-orbit-name";name.textContent=c.name;
    card.append(logo,name);host.appendChild(card);
