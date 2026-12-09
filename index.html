@@ -127,19 +127,25 @@
     .client-showcase{background:#0b1a2a;color:#fff;padding:27px 0 30px;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.12);overflow:hidden}
     .client-showcase .kicker{color:#9fc3ff;text-align:center}
     .client-showcase h2{color:#fff;text-align:center;font-size:clamp(1.3rem,2.5vw,1.8rem);margin:5px 0 20px}
-    .logo-marquee{position:relative;display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-    .logo-track{display:flex;align-items:center;gap:14px;width:max-content;animation:client-scroll 42s linear infinite;padding:5px 7px}
-    .logo-marquee:hover .logo-track{animation-play-state:paused}
-    .client-wordmark{min-width:150px;height:66px;padding:10px 18px;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid rgba(203,222,245,.22);border-radius:14px;background:rgba(255,255,255,.07);color:#f5f8ff;font-weight:850;font-size:1rem;letter-spacing:.015em;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.12)}
-    .client-wordmark:nth-child(3n){font-weight:700;font-style:italic;color:#c5dcff}
-    .client-wordmark:nth-child(4n){border-radius:999px}
-    @keyframes client-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-    .client-wordmark.logo-image{gap:10px}
-    .client-wordmark.logo-image img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:7px;padding:3px}
-    .platform-mark img{width:21px;height:21px;object-fit:contain;border-radius:4px}
-    .platform-card .platform-mark img{width:27px;height:27px}
-    .client-caption{text-align:center;color:#aebed0;font-size:.78rem;margin:14px 0 0}
+    .client-intro{text-align:center;color:#aebed0;margin:0 0 8px;font-size:.92rem}
+    .client-orbit{position:relative;max-width:820px;min-height:260px;margin:12px auto 0;display:grid;place-items:center;overflow:hidden}
+    .client-orbit-ring{position:absolute;width:min(76vw,560px);height:min(76vw,560px);max-height:240px;max-width:560px;border:1px solid rgba(150,190,235,.16);border-radius:50%;box-shadow:0 0 0 28px rgba(255,255,255,.018),0 0 0 58px rgba(255,255,255,.014);animation:orbit-spin 24s linear infinite}
+    .client-orbit-items{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,20px);align-items:center;padding:16px clamp(10px,4vw,36px)}
+    .client-orbit-card{min-width:0;min-height:176px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px 8px;text-align:center;text-decoration:none;color:#f5f8ff;border:1px solid rgba(203,222,245,.25);border-radius:50%;aspect-ratio:1/1;background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.13),rgba(255,255,255,.045) 68%);box-shadow:0 12px 28px rgba(0,0,0,.16);animation:client-pop .65s cubic-bezier(.2,.8,.2,1) both;transition:transform .25s ease,border-color .25s ease,background .25s ease}
+    .client-orbit-card:hover{transform:translateY(-5px) scale(1.035);border-color:#9fc3ff;background:rgba(255,255,255,.12)}
+    .client-orbit-card:nth-child(2){animation-delay:.08s}.client-orbit-card:nth-child(3){animation-delay:.16s}
+    .client-orbit-logo{width:62px;height:62px;display:grid;place-items:center;flex:0 0 auto;border-radius:50%;background:#fff;padding:10px;box-shadow:0 4px 14px rgba(0,0,0,.16)}
+    .client-orbit-logo img{width:100%;height:100%;object-fit:contain}
+    .client-orbit-name{font-size:clamp(.78rem,1.7vw,1rem);font-weight:850;line-height:1.2;overflow-wrap:anywhere}
+    .client-orbit-card.text-only .client-orbit-logo{background:rgba(255,255,255,.13);color:#fff;font-size:1.1rem;font-weight:900;border:1px solid rgba(255,255,255,.2)}
+    .client-orbit-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 auto 4px;color:#c5d5e7;font-size:.82rem;font-weight:750}
+    .client-orbit-controls button{width:34px;height:34px;border-radius:50%;border:1px solid rgba(203,222,245,.35);background:rgba(255,255,255,.08);color:#fff;font-size:1.35rem;line-height:1;cursor:pointer}
+    .client-orbit-controls button:hover{background:rgba(255,255,255,.18)}
+    .client-caption{text-align:center;color:#aebed0;font-size:.78rem;line-height:1.6;max-width:760px;margin:12px auto 0;padding:0 18px}
+    @keyframes orbit-spin{to{transform:rotate(360deg)}}@keyframes client-pop{from{opacity:0;transform:rotate(-12deg) scale(.78)}to{opacity:1;transform:rotate(0) scale(1)}}
+    .platform-mark img{width:21px;height:21px;object-fit:contain;border-radius:4px}.platform-card .platform-mark img{width:27px;height:27px}
+    @media(prefers-reduced-motion:reduce){.client-orbit-ring{animation:none}.client-orbit-card{animation:none}}
+    @media(max-width:600px){.client-orbit{min-height:190px}.client-orbit-ring{width:210px;height:210px;max-height:210px}.client-orbit-items{gap:7px;padding:12px 10px}.client-orbit-card{min-height:0;padding:9px 4px;gap:8px}.client-orbit-logo{width:48px;height:48px;padding:8px}.client-orbit-name{font-size:.72rem}.client-caption{font-size:.72rem;margin-top:10px}}
     .platform-card .platform-brand{display:flex;align-items:center;gap:10px;font-weight:850;color:var(--navy);font-size:1.05rem}
     .platform-brand .platform-mark{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:#edf3fb;color:#193b60;font-size:.75rem;font-weight:950;letter-spacing:-.04em}
     .platform-card:nth-child(1) .platform-mark{background:#e9f7ef;color:#14a800}
@@ -148,7 +154,7 @@
     .platform-card:nth-child(4) .platform-mark{background:#e9f0ff;color:#0a66c2}
     .platform-card:nth-child(5) .platform-mark{background:#f2eaff;color:#6c36b5}
     @media(prefers-reduced-motion:reduce){.logo-track{animation:none}.hero-platform-links a,.platform-card{transition:none}}
-    @media(max-width:600px){.hero{padding:56px 0 48px}.client-wordmark{min-width:128px;height:58px;font-size:.9rem}.client-wordmark.logo-image img{width:28px;height:28px}.logo-track{gap:10px;animation-duration:34s}}
+    @media(max-width:600px){.hero{padding:56px 0 48px}}
 
   </style>
 </head>
@@ -190,11 +196,18 @@
     <div class="wrap">
       <div class="kicker">Enterprise delivery experience</div>
       <h2>Organizations and teams I have supported</h2>
+      <p class="client-intro">Selected client and project experience</p>
     </div>
-    <div class="logo-marquee" aria-label="Continuously moving client name showcase">
-      <div class="logo-track"><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=jumio.com&amp;sz=128" alt="Jumio logo" loading="lazy"><span>Jumio</span></span><span class="client-wordmark">ICG Automation</span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=tcs.com&amp;sz=128" alt="TCS logo" loading="lazy"><span>TCS</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=rbc.com&amp;sz=128" alt="RBC logo" loading="lazy"><span>RBC</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=scotiabank.com&amp;sz=128" alt="Scotiabank logo" loading="lazy"><span>Scotiabank</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=td.com&amp;sz=128" alt="TD Bank logo" loading="lazy"><span>TD Bank</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=tmforum.org&amp;sz=128" alt="TM Forum logo" loading="lazy"><span>TM Forum</span></span><span class="client-wordmark">MIR Digital Solutions</span><span class="client-wordmark">Woodgreens</span><span class="client-wordmark">Wash Laundry</span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=prepaynation.com&amp;sz=128" alt="PrePayNations logo" loading="lazy"><span>PrePayNations</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=danieli.com&amp;sz=128" alt="Danieli logo" loading="lazy"><span>Danieli</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=techmahindra.com&amp;sz=128" alt="Tech Mahindra logo" loading="lazy"><span>Tech Mahindra</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=jumio.com&amp;sz=128" alt="Jumio logo" loading="lazy"><span>Jumio</span></span><span class="client-wordmark">ICG Automation</span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=tcs.com&amp;sz=128" alt="TCS logo" loading="lazy"><span>TCS</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=rbc.com&amp;sz=128" alt="RBC logo" loading="lazy"><span>RBC</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=scotiabank.com&amp;sz=128" alt="Scotiabank logo" loading="lazy"><span>Scotiabank</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=td.com&amp;sz=128" alt="TD Bank logo" loading="lazy"><span>TD Bank</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=tmforum.org&amp;sz=128" alt="TM Forum logo" loading="lazy"><span>TM Forum</span></span><span class="client-wordmark">MIR Digital Solutions</span><span class="client-wordmark">Woodgreens</span><span class="client-wordmark">Wash Laundry</span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=prepaynation.com&amp;sz=128" alt="PrePayNations logo" loading="lazy"><span>PrePayNations</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=danieli.com&amp;sz=128" alt="Danieli logo" loading="lazy"><span>Danieli</span></span><span class="client-wordmark logo-image"><img src="https://www.google.com/s2/favicons?domain=techmahindra.com&amp;sz=128" alt="Tech Mahindra logo" loading="lazy"><span>Tech Mahindra</span></span></div>
+    <div class="client-orbit" aria-live="polite" aria-atomic="true">
+      <div class="client-orbit-ring" aria-hidden="true"></div>
+      <div class="client-orbit-items" id="clientOrbitItems"></div>
     </div>
-    <p class="client-caption">Selected client and project experience. Names are presented for professional experience context; no endorsement is implied.</p>
+    <div class="client-orbit-controls">
+      <button type="button" id="clientPrev" aria-label="Previous organizations">‹</button>
+      <span id="clientPageLabel">01 / 05</span>
+      <button type="button" id="clientNext" aria-label="Next organizations">›</button>
+    </div>
+    <p class="client-caption">Company names and logos link to their official websites where available. Their inclusion indicates professional experience only; no endorsement or affiliation is implied.</p>
   </section>
 
   <section id="platforms" class="platforms">
@@ -474,6 +487,51 @@
   </section>
 </main>
 <footer><div class="wrap"><span>© <span id="year"></span> Debajyoti Adhya. All rights reserved.</span><span>Oshawa, Ontario, Canada</span></div></footer>
+<script>
+(function(){
+ const companies=[
+ {name:"Jumio",domain:"jumio.com",url:"https://www.jumio.com/"},
+ {name:"ICG Automation",domain:"icgautomation.com",url:"https://icgautomation.com/"},
+ {name:"TCS",domain:"tcs.com",url:"https://www.tcs.com/"},
+ {name:"RBC",domain:"rbc.com",url:"https://www.rbc.com/"},
+ {name:"Scotiabank",domain:"scotiabank.com",url:"https://www.scotiabank.com/"},
+ {name:"TD Bank",domain:"td.com",url:"https://www.td.com/"},
+ {name:"TM Forum",domain:"tmforum.org",url:"https://www.tmforum.org/"},
+ {name:"MIR Digital Solutions",domain:null,url:null},
+ {name:"Woodgreens",domain:null,url:null},
+ {name:"Wash Laundry",domain:null,url:null},
+ {name:"PrePayNations",domain:"prepaynation.com",url:"https://www.prepaynation.com/"},
+ {name:"Danieli",domain:"danieli.com",url:"https://www.danieli.com/"},
+ {name:"Tech Mahindra",domain:"techmahindra.com",url:"https://www.techmahindra.com/"}
+ ];
+ const host=document.getElementById("clientOrbitItems"),label=document.getElementById("clientPageLabel");
+ if(!host)return;
+ let page=0,timer=null;const pageCount=Math.ceil(companies.length/3);
+ function render(){
+  host.innerHTML="";
+  for(let i=0;i<3;i++){
+   const c=companies[(page*3+i)%companies.length];
+   const card=document.createElement(c.url?"a":"div");
+   card.className="client-orbit-card"+(c.domain?"":" text-only");
+   if(c.url){card.href=c.url;card.target="_blank";card.rel="noopener noreferrer";card.setAttribute("aria-label","Visit official website of "+c.name);}
+   else card.setAttribute("aria-label",c.name+" — website link not verified");
+   const logo=document.createElement("span");logo.className="client-orbit-logo";
+   if(c.domain){
+    const img=document.createElement("img");img.src="https://www.google.com/s2/favicons?domain="+encodeURIComponent(c.domain)+"&sz=128";img.alt=c.name+" logo";img.loading="lazy";
+    img.onerror=function(){logo.textContent=c.name.split(/\\s+/).map(x=>x[0]).join("").slice(0,3);};logo.appendChild(img);
+   }else logo.textContent=c.name.split(/\\s+/).map(x=>x[0]).join("").slice(0,3);
+   const name=document.createElement("span");name.className="client-orbit-name";name.textContent=c.name;
+   card.append(logo,name);host.appendChild(card);
+  }
+  label.textContent=String(page+1).padStart(2,"0")+" / "+String(pageCount).padStart(2,"0");
+ }
+ function next(){page=(page+1)%pageCount;render()}function prev(){page=(page-1+pageCount)%pageCount;render()}
+ function restart(){if(timer)clearInterval(timer);timer=setInterval(next,5000)}
+ document.getElementById("clientNext").addEventListener("click",()=>{next();restart()});
+ document.getElementById("clientPrev").addEventListener("click",()=>{prev();restart()});
+ render();restart();document.addEventListener("visibilitychange",()=>{if(document.hidden)clearInterval(timer);else restart()});
+})();
+</script>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
