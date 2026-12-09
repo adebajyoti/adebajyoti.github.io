@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Debajyoti Adhya — Senior Project Manager specializing in enterprise technology delivery, cybersecurity, cloud, data governance and transformation.">
-  <title>Debajyoti Adhya | Senior Project Manager</title>
+  <meta name="description" content="Debajyoti Adhya — freelance Project Manager, Scrum Master and Agile delivery professional specializing in enterprise technology, QA, Azure, cloud and transformation.">
+  <title>Debajyoti Adhya | Project Manager & Freelance Delivery Consultant</title>
   <style>
     :root{--navy:#10243a;--blue:#2563eb;--ink:#172536;--muted:#617184;--pale:#f3f7fb;--line:#dce5ef;--white:#fff}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
@@ -13,7 +13,7 @@
     header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
     nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{font-weight:800;letter-spacing:.02em;color:var(--navy);text-decoration:none}
-    .navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#425267;font-size:.92rem;font-weight:600}
+    .navlinks{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.navlinks a{text-decoration:none;color:#425267;font-size:.86rem;font-weight:650;white-space:nowrap}
     .navlinks a:hover,.textlink:hover{color:var(--blue)}
     .menu{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:1rem}
     .hero{background:radial-gradient(circle at 85% 20%,#294d75 0,transparent 30%),linear-gradient(125deg,#0d2035,#183b5c);color:#fff;padding:94px 0 88px}
@@ -55,6 +55,65 @@
     footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:800px){.navlinks{display:none;position:absolute;top:69px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.stats{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr 1fr}}
     @media(max-width:540px){.hero{padding:70px 0 65px}.stats{margin-top:-22px}.cards,.certs,.education{grid-template-columns:1fr}section{padding:60px 0}.stat{padding:15px}.stat strong{font-size:1.35rem}}
+
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:42px;align-items:center}
+    .hero-photo-wrap{justify-self:end;width:250px;height:300px;border:5px solid rgba(255,255,255,.18);border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.24);background:#fff}
+    .hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}
+    .profile-meta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+    .profile-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);font-size:.85rem;font-weight:700;color:#fff}
+    .upwork-proof{background:#f7fafc}
+    .upwork-banner{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+    .upwork-badges{display:flex;gap:9px;flex-wrap:wrap}
+    .upwork-badge{border-radius:999px;padding:8px 13px;font-weight:800;font-size:.84rem;background:#e8f7ed;color:#126b36;border:1px solid #bfe7cb}
+    .upwork-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .upwork-metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px}
+    .upwork-metric strong{display:block;font-size:1.65rem;line-height:1.2;color:var(--navy)}
+    .upwork-metric span{font-size:.9rem;color:var(--muted)}
+    .upwork-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+    .review-tags{display:flex;gap:9px;flex-wrap:wrap}
+    .review-tag{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#fff;color:#425267;font-size:.9rem;font-weight:650}
+    .rate-line{font-size:1.2rem;font-weight:800;color:var(--navy)}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr 190px;gap:20px}.hero-photo-wrap{width:185px;height:225px}.upwork-metrics{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.hero-grid{grid-template-columns:1fr}.hero-photo-wrap{grid-row:1;justify-self:start;width:145px;height:170px;margin-bottom:8px}.upwork-columns{grid-template-columns:1fr}}
+
+
+    .coaching-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
+    .coaching-highlight{background:linear-gradient(135deg,#10243a,#1b4b70);color:#fff;border-radius:16px;padding:26px}
+    .coaching-highlight h3{color:#fff;margin:0 0 12px}
+    .coaching-highlight p{color:#d7e4ef;margin:0}
+    .coaching-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+    .coaching-stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:13px}
+    .coaching-stat strong{display:block;font-size:1.35rem}
+    .coaching-stat span{font-size:.8rem;color:#d7e4ef}
+    .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#0b1a2a;border-radius:16px;overflow:hidden;box-shadow:0 14px 35px rgba(15,35,55,.12)}
+    .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .language-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+    .language-list span{padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700;color:#294c73}
+    @media(max-width:700px){.coaching-grid{grid-template-columns:1fr}.coaching-stats{grid-template-columns:repeat(2,1fr)}}
+
+
+    .udemy-banner{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:linear-gradient(135deg,#2b2454,#5b2ca0);color:#fff;border-radius:18px;padding:26px;margin-bottom:22px}
+    .udemy-banner h3{color:#fff;margin:0 0 8px}.udemy-banner p{color:#e7defb;margin:0}
+    .udemy-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 24px}
+    .udemy-metric{background:#f7f5fc;border:1px solid #e5def5;border-radius:13px;padding:17px}
+    .udemy-metric strong{display:block;font-size:1.55rem;color:#38236c}.udemy-metric span{font-size:.88rem;color:var(--muted)}
+    .udemy-courses{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .udemy-course{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+    .udemy-course h3{font-size:1.02rem;line-height:1.4;margin:0 0 12px;color:var(--ink)}
+    .udemy-course .course-meta{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+    .udemy-course .course-meta span{border:1px solid var(--line);border-radius:7px;padding:4px 8px}
+    .udemy-note{font-size:.85rem;color:var(--muted);margin-top:16px}
+    .platforms{padding:54px 0;background:#f7f9fc;border-bottom:1px solid var(--line)}
+    .platform-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+    .platform-card{display:flex;flex-direction:column;justify-content:space-between;gap:13px;min-height:145px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;box-shadow:0 8px 24px rgba(15,35,55,.045);transition:transform .18s ease,border-color .18s ease}
+    .platform-card:hover{transform:translateY(-3px);border-color:#9db7d4}
+    .platform-card strong{font-size:1.06rem;color:var(--navy)}.platform-card span{font-size:.88rem;color:var(--muted)}
+    .platform-card em{font-style:normal;font-size:.88rem;font-weight:800;color:var(--blue)}
+    .contact .actions{max-width:520px}
+    @media(max-width:900px){.platform-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:600px){.platform-grid{grid-template-columns:1fr 1fr}.platform-card{min-height:132px;padding:15px}.navlinks{gap:13px}}
+    @media(max-width:700px){.udemy-banner{grid-template-columns:1fr}.udemy-metrics{grid-template-columns:1fr 1fr}.udemy-courses{grid-template-columns:1fr}}
+
   </style>
 </head>
 <body>
@@ -63,19 +122,36 @@
     <a class="brand" href="#top">DEBAJYOTI ADHYA</a>
     <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">Menu</button>
     <div class="navlinks">
-      <a href="#about">Profile</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+      <a href="#about">Profile</a><a href="#expertise">Expertise</a><a href="#services">Freelance Services</a><a href="#platforms">Hire / Book</a><a href="#coaching">Training & Coaching</a><a href="#udemy">Udemy Courses</a><a href="#intro-video">Video Introduction</a><a href="#upwork">Upwork Results</a><a href="#tools">Tools</a><a href="#process">How I Work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
     </div>
   </nav>
 </header>
 <main id="top">
   <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Project Manager · Scrum Master · Technology & Transformation</div>
+        <h1>Turning complex technology programmes into measurable outcomes.</h1>
+        <p>14+ years leading enterprise technology delivery across banking, financial services, cloud platforms, data governance, cybersecurity and business transformation.</p>
+        <div class="actions">
+          <a class="btn primary" href="#services">Explore freelance services</a>
+          <a class="btn secondary" href="https://www.upwork.com/freelancers/~0154776e1f66d03ccb?companyReference=895528896182669314&amp;mp_source=share" target="_blank" rel="noopener">Hire me on Upwork ↗</a>
+        </div>
+        <div class="profile-meta"><span class="profile-pill">● Open for work</span><span class="profile-pill">Canada</span><span class="profile-pill">Upwork: $30/hr</span></div>
+      </div>
+      <div class="hero-photo-wrap"><img class="hero-photo" src="debajyoti-profile.jpg" alt="Professional portrait of Debajyoti Adhya"></div>
+    </div>
+  </section>
+
+  <section id="platforms" class="platforms">
     <div class="wrap">
-      <div class="eyebrow">Senior Project Manager · Technology & Transformation</div>
-      <h1>Turning complex technology programmes into measurable outcomes.</h1>
-      <p>14+ years leading enterprise technology delivery across banking, financial services, cloud platforms, data governance, cybersecurity and business transformation.</p>
-      <div class="actions">
-        <a class="btn primary" href="#experience">Explore experience</a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      <div class="section-head"><div class="kicker">Work with me</div><h2>Choose your preferred platform.</h2><p class="lead">Hire me for freelance delivery, book personalized coaching, explore my courses, or connect professionally.</p></div>
+      <div class="platform-grid">
+        <a class="platform-card" href="https://www.upwork.com/freelancers/~0154776e1f66d03ccb?companyReference=895528896182669314&amp;mp_source=share" target="_blank" rel="noopener"><strong>Upwork</strong><span>Hire me for project management, Agile delivery and IT consulting.</span><em>View profile &amp; hire ↗</em></a>
+        <a class="platform-card" href="https://preply.in/stjo52mV?ts=17967835" target="_blank" rel="noopener"><strong>Preply</strong><span>Book a trial lesson for project management and certification coaching.</span><em>Book a lesson ↗</em></a>
+        <a class="platform-card" href="https://www.udemy.com/user/debajyoti-adhya/" target="_blank" rel="noopener"><strong>Udemy</strong><span>Explore PMP, PMI-ACP, Scrum and Microsoft Azure courses.</span><em>View my courses ↗</em></a>
+        <a class="platform-card" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener"><strong>LinkedIn</strong><span>Connect with me for professional networking and opportunities.</span><em>Connect ↗</em></a>
+        <a class="platform-card" href="https://topmate.io/debajyoti_adhya" target="_blank" rel="noopener"><strong>Topmate</strong><span>Book a 1:1 consultation, mentoring or career guidance session.</span><em>Book a session ↗</em></a>
       </div>
     </div>
   </section>
@@ -86,6 +162,38 @@
     <div class="stat"><strong>20+ apps</strong><span>Coordinated release ecosystem</span></div>
     <div class="stat"><strong>32%</strong><span>Improvement in delivery predictability</span></div>
   </div>
+  <section id="upwork" class="upwork-proof">
+    <div class="wrap">
+      <div class="upwork-banner">
+        <div><div class="kicker">Freelance track record</div><h2>Proven delivery on Upwork.</h2>
+          <p class="lead">A verified freelancer profile with a strong record of completed client engagements.</p>
+        </div>
+        <div class="upwork-badges"><span class="upwork-badge">100% Job Success</span><span class="upwork-badge">Top Rated Plus</span><span class="upwork-badge">Open for work</span></div>
+      </div>
+      <div class="upwork-metrics">
+        <div class="upwork-metric"><strong>$100K+</strong><span>Total Upwork earnings</span></div>
+        <div class="upwork-metric"><strong>48</strong><span>Total jobs</span></div>
+        <div class="upwork-metric"><strong>4,043</strong><span>Total hours worked</span></div>
+        <div class="upwork-metric"><strong>$30/hr</strong><span>Hourly rate shown on profile</span></div>
+      </div>
+      <div class="upwork-columns">
+        <div class="panel">
+          <h3>Upwork profile focus</h3>
+          <p class="rate-line">Project Manager | Scrum Master | QA | Azure | SAFe | ClickUp | Asana | Jira Automation</p>
+          <p style="color:var(--muted);margin-bottom:0">The profile describes 10+ years in IT, with experience as a Project Manager, Scrum Master and Agile Coach, delivering quality assurance testing and cloud implementation projects.</p>
+        </div>
+        <div class="panel">
+          <h3>Client feedback themes</h3>
+          <div class="review-tags">
+            <span class="review-tag">Committed to Quality · 6</span><span class="review-tag">Collaborative · 5</span>
+            <span class="review-tag">Professional · 5</span><span class="review-tag">Clear Communicator · 4</span>
+          </div>
+          <p style="color:var(--muted);margin:16px 0 0">Based on the client feedback insights displayed on the supplied Upwork profile screenshots.</p>
+        </div>
+      </div>
+      <div class="actions" style="margin-top:22px"><a class="btn" style="background:#168a43;color:#fff" href="https://www.upwork.com/freelancers/~0154776e1f66d03ccb?companyReference=895528896182669314&amp;mp_source=share" target="_blank" rel="noopener">View Upwork profile ↗</a></div>
+    </div>
+  </section>
 
   <section id="about">
     <div class="wrap about-grid">
@@ -94,6 +202,7 @@
         <h2>Delivery leadership grounded in governance, collaboration and execution.</h2>
         <p class="lead">Based in Oshawa, Ontario, Debajyoti is a senior technology project manager with experience guiding complex initiatives in highly regulated financial-services environments. He brings together business stakeholders, architecture, engineering, security, risk and operations teams to turn strategic priorities into controlled delivery plans.</p>
         <p class="lead" style="margin-top:15px">His work spans cloud modernization, enterprise data platforms, identity and access governance, cybersecurity risk, regulatory controls, vendor management and executive reporting.</p>
+        <p class="lead" style="margin-top:15px">The Upwork profile also highlights hands-on project delivery across quality assurance testing and cloud implementation, supported by SQL, Microsoft Azure, Microsoft Project, Jira, Azure DevOps Boards, Kanban, Asana and ClickUp.</p>
       </div>
       <aside class="panel">
         <h3>Core capabilities</h3>
@@ -115,6 +224,137 @@
         <article class="card"><div class="num">05 / GOVERNANCE</div><h3>PMO & portfolio controls</h3><p>Standardized project charters, integrated schedules, RAID logs, resource forecasts, dashboards, intake controls and stage gates.</p></article>
         <article class="card"><div class="num">06 / PEOPLE</div><h3>Cross-functional leadership</h3><p>Alignment across business, architecture, security, infrastructure, engineering, compliance, vendors and globally distributed teams.</p></article>
       </div>
+    </div>
+  </section>
+
+
+  <section id="services" class="expertise">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Freelance services</div><h2>Flexible project delivery support for your business.</h2><p class="lead">Practical, outcome-focused support for organizations that need experienced technology project leadership, stronger delivery governance or help turning complex requirements into executable plans.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">SERVICE 01</div><h3>IT Project &amp; Programme Management</h3><p>End-to-end project planning, delivery coordination, milestone tracking, stakeholder alignment, RAID management and executive status reporting.</p></article>
+        <article class="card"><div class="num">SERVICE 02</div><h3>PMO Setup &amp; Project Governance</h3><p>Project charters, integrated plans, RACI matrices, RAID logs, governance routines, dashboards, intake processes and stage-gate controls.</p></article>
+        <article class="card"><div class="num">SERVICE 03</div><h3>Business Analysis &amp; Requirements</h3><p>Discovery workshops, stakeholder interviews, current/future-state analysis, requirements documentation, process mapping and backlog refinement.</p></article>
+        <article class="card"><div class="num">SERVICE 04</div><h3>Agile, Scrum &amp; SAFe Delivery</h3><p>Sprint and release planning, PI Planning facilitation, dependency management, backlog governance, delivery metrics and team coordination.</p></article>
+        <article class="card"><div class="num">SERVICE 05</div><h3>Cloud &amp; Data Transformation Coordination</h3><p>Project coordination for Azure and cloud modernization, data platforms, migration planning, integration dependencies and operational readiness.</p></article>
+        <article class="card"><div class="num">SERVICE 06</div><h3>Cybersecurity &amp; Risk Programme Coordination</h3><p>Security workstream coordination, risk and control tracking, remediation governance, audit evidence coordination and production-readiness checkpoints.</p></article>
+      </div>
+      <div class="panel" style="margin-top:20px"><h3>Work with me on Upwork</h3><p style="color:var(--muted);margin:0 0 16px">View my Upwork profile and contact me through the platform to discuss your project scope and requirements.</p><a class="btn" style="background:var(--blue);color:white" href="https://www.upwork.com/freelancers/~0154776e1f66d03ccb?companyReference=895528896182669314&amp;mp_source=share" target="_blank" rel="noopener">View Upwork profile ↗</a></div>
+    </div>
+  </section>
+
+  <section id="coaching">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Training, tutoring & certification coaching</div>
+        <h2>Build project management skills with practical, personalized guidance.</h2>
+        <p class="lead">Coaching for working professionals, aspiring project managers and learners preparing for professional certifications. PMP preparation follows a structured, exam-focused framework grounded in real-world project management experience. Sessions connect concepts to workplace situations, project challenges and practical application.</p>
+      </div>
+      <div class="coaching-grid">
+        <div class="coaching-highlight">
+          <h3>Learn with real-world project experience</h3>
+          <p>As a Canada-based Project Management Professional (PMP®) with 14+ years of experience across IT and project delivery, I bring practical examples from banking, cloud transformation, ERP, data governance and digital transformation into each learning session.</p>
+          <div class="coaching-stats">
+            <div class="coaching-stat"><strong>14+ years</strong><span>Industry experience</span></div>
+            <div class="coaching-stat"><strong>$20</strong><span>Per lesson shown on Preply profile</span></div>
+            <div class="coaching-stat"><strong>5 lessons</strong><span>Shown on Preply profile snapshot</span></div><div class="coaching-stat"><strong>3 languages</strong><span>English, Bengali, Hindi</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Training and coaching areas</h3>
+          <ul style="margin:0;padding-left:20px;color:var(--muted)">
+            <li>PMP® exam preparation and project management fundamentals</li>
+            <li>PMI-ACP® concepts and Agile practices</li>
+            <li>Scrum Master and Agile certification preparation</li>
+            <li>Practical Scrum, Kanban and project delivery methods</li>
+            <li>Career guidance and applying project management at work</li>
+          </ul>
+          <div class="language-list"><span>English</span><span>Bengali</span><span>Hindi</span></div>
+          <p style="color:var(--muted);font-size:.9rem;margin:18px 0 14px">Teaching approach: personalized explanations, real-world scenarios and practical application—not theory alone.</p>
+          <a class="btn" style="background:var(--blue);color:#fff" href="https://preply.in/stjo52mV?ts=17967835" target="_blank" rel="noopener">Book a lesson on Preply ↗</a>
+        </div>
+      </div>
+      <p style="color:var(--muted);font-size:.86rem;margin-top:14px">The $20 per lesson amount reflects the rate visible in the supplied Preply profile screenshot and may change on the booking platform.</p>
+    </div>
+  </section>
+
+
+  <section id="udemy" class="expertise">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Udemy instructor portfolio</div>
+        <h2>Practical certification learning, built for exam preparation.</h2>
+        <p class="lead">I create project management, Agile, Scrum and Microsoft Azure practice-test courses to help learners reinforce key concepts and prepare for professional certification exams.</p>
+      </div>
+      <div class="udemy-banner">
+        <div>
+          <h3>Debajyoti Adhya · Udemy Instructor</h3>
+          <p>Course portfolio spanning PMP®, PMI-ACP®, Scrum Product Ownership and Microsoft Azure fundamentals and administration.</p>
+        </div>
+        <a class="btn" style="background:#fff;color:#38236c;white-space:nowrap" href="https://www.udemy.com/user/debajyoti-adhya/" target="_blank" rel="noopener">Find my Udemy courses ↗</a>
+      </div>
+      <div class="udemy-metrics" aria-label="Udemy instructor profile snapshot">
+        <div class="udemy-metric"><strong>102K+</strong><span>Learners shown on profile</span></div>
+        <div class="udemy-metric"><strong>4.0 / 5</strong><span>Overall instructor rating shown</span></div>
+        <div class="udemy-metric"><strong>659</strong><span>Instructor ratings shown</span></div>
+      </div>
+      <div class="section-head" style="margin-bottom:14px">
+        <h2 style="font-size:1.45rem">Selected courses</h2>
+        <p class="udemy-note">Ratings and review counts below are reproduced from the Udemy profile screenshots supplied for this website update (December 8, 2026); they may change over time.</p>
+      </div>
+      <div class="udemy-courses">
+        <article class="udemy-course">
+          <h3>PMI-ACP®: Agile Certified Project Management 200 Questions</h3>
+          <div class="course-meta"><span>★ 4.0</span><span>103 ratings</span></div>
+        </article>
+        <article class="udemy-course">
+          <h3>PMP® Practice Test: Project Management Professional 2021</h3>
+          <div class="course-meta"><span>★ 3.9</span><span>110 ratings</span></div>
+        </article>
+        <article class="udemy-course">
+          <h3>PSPO1 Practice Tests Scrum Product Owner Certification – 1600Q</h3>
+          <div class="course-meta"><span>★ 3.7</span><span>57 ratings</span></div>
+        </article>
+        <article class="udemy-course">
+          <h3>Microsoft AZ-900: Azure Fundamentals Exam Preparation Test</h3>
+          <div class="course-meta"><span>★ 4.3</span><span>286 ratings</span></div>
+        </article>
+        <article class="udemy-course">
+          <h3>Microsoft AZ-104: Azure Administrator Exam Prep Test</h3>
+          <div class="course-meta"><span>★ 3.7</span><span>103 ratings</span></div>
+        </article>
+      </div>
+      <p class="udemy-note">Visit my instructor profile for current course listings, availability and pricing.</p>
+    </div>
+  </section>
+
+  <section id="intro-video" class="expertise">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Video introduction</div>
+        <h2>Meet Debajyoti</h2>
+        <p class="lead">Watch my introduction to learn more about my teaching approach and project management coaching.</p>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://player.vimeo.com/video/1198886945" title="Debajyoti A. tutor video introduction" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p style="color:var(--muted);font-size:.9rem;margin-top:14px">If the embedded video does not load, <a href="https://vimeo.com/1198886945?fl=pl&amp;fe=sh" target="_blank" rel="noopener">watch the introduction on Vimeo ↗</a>.</p>
+    </div>
+  </section>
+
+  <section id="tools" class="expertise">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Tools & delivery methods</div><h2>Tools and frameworks used to keep delivery moving.</h2>
+        <p class="lead">Project management, collaboration, workflow and technical tools highlighted in the Upwork profile.</p></div>
+      <div class="panel"><div class="chips">
+        <span class="chip">Microsoft Project</span><span class="chip">Jira</span><span class="chip">Azure DevOps Boards</span><span class="chip">Kanban</span><span class="chip">Asana</span><span class="chip">ClickUp</span><span class="chip">SQL</span><span class="chip">Microsoft Azure</span><span class="chip">Scrum</span><span class="chip">SAFe</span><span class="chip">Quality Assurance Testing</span><span class="chip">Cloud Implementation</span>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap"><div class="section-head"><div class="kicker">How I work</div><h2>A clear, structured approach from kickoff to handover.</h2><p class="lead">Engagements are shaped around your goals, team structure and delivery needs.</p></div>
+      <div class="cards"><article class="card"><div class="num">STEP 01</div><h3>Understand</h3><p>Clarify business outcomes, scope, stakeholders, constraints, current delivery status and success measures.</p></article><article class="card"><div class="num">STEP 02</div><h3>Plan</h3><p>Translate the need into a practical roadmap, work plan, milestones, ownership, dependencies, risks and reporting cadence.</p></article><article class="card"><div class="num">STEP 03</div><h3>Deliver &amp; improve</h3><p>Coordinate execution, surface blockers early, communicate progress and adapt plans while keeping outcomes visible.</p></article></div>
     </div>
   </section>
 
@@ -174,8 +414,8 @@
 
   <section id="contact" class="contact">
     <div class="wrap contact-row">
-      <div><div class="kicker">Let’s connect</div><h2>Have a complex delivery challenge?</h2><p class="lead">Connect with Debajyoti to discuss programme delivery, technology transformation and project leadership opportunities.</p></div>
-      <a class="btn primary" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      <div><div class="kicker">Let’s connect</div><h2>Have a complex delivery challenge?</h2><p class="lead">Connect with Debajyoti for technology project delivery, freelance consulting, PMP and Agile coaching, or personalized project management training.</p></div>
+      <div class="actions"><a class="btn primary" href="https://www.upwork.com/freelancers/~0154776e1f66d03ccb?companyReference=895528896182669314&amp;mp_source=share" target="_blank" rel="noopener">Hire me on Upwork ↗</a><a class="btn secondary" href="https://preply.in/stjo52mV?ts=17967835" target="_blank" rel="noopener">Book on Preply ↗</a><a class="btn secondary" href="https://www.udemy.com/user/debajyoti-adhya/" target="_blank" rel="noopener">Udemy courses ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/debajyoti-adhya-a1567b77?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://topmate.io/debajyoti_adhya" target="_blank" rel="noopener">Book on Topmate ↗</a></div>
     </div>
   </section>
 </main>

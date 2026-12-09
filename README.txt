@@ -1,21 +1,38 @@
-# Debajyoti Adhya — Free portfolio website
+# Debajyoti Adhya — Freelance and Coaching Portfolio
 
-## Files
-- `index.html` — complete responsive portfolio website. No paid theme, framework, database, or external assets are required.
+This package contains:
+- `index.html` — responsive portfolio website
+- `debajyoti-profile.jpg` — profile photograph used by the website
 
-## Preview on your computer
-Open `index.html` in a browser.
+## Included sections
+- Professional profile and career highlights
+- Upwork profile metrics and link
+- Freelance IT project delivery services
+- Training, tutoring and certification coaching
+- English, Bengali and Hindi language availability
+- Embedded Vimeo video introduction
+- Preply booking link
+- Tools, work approach, career history and credentials
 
-## Publish for $0 with GitHub Pages
-1. Create or sign in to a GitHub account.
-2. Create a **public** repository named `debajyoti-adhya.github.io` (or any repository name).
-3. Upload `index.html` to the repository's root.
-4. For a repository named `debajyoti-adhya.github.io`, GitHub Pages can publish it at `https://debajyoti-adhya.github.io/`. For another repository, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save. The URL will be `https://YOUR-USERNAME.github.io/REPOSITORY/`.
-5. Wait for the Pages deployment to finish.
+## Publish the update to GitHub Pages
+1. Extract this ZIP file.
+2. Open your existing GitHub Pages repository.
+3. Upload `index.html` and `debajyoti-profile.jpg` to the repository root, replacing the existing files.
+4. Commit the changes.
+5. Refresh your published website after GitHub Pages finishes deploying.
 
-GitHub Pages hosting for a public repository is available at no charge. A custom domain is optional and normally costs money, so use the free `github.io` address to keep the website cost at $0.
+The video is embedded from the supplied Vimeo URL. The Preply link is the booking link shown on the Vimeo page. The $20 per lesson rate is labelled as the amount visible in the supplied profile screenshot and may change on Preply.
 
-## Before publishing
-- Review every career date, project result and certification for accuracy.
-- Add a professional email address only if you want it publicly visible.
-- The site intentionally omits your street address, phone number and email because they were not supplied for public display.
+
+## Udemy instructor portfolio update
+The website now includes a dedicated Udemy section with the instructor metrics and five course titles/ratings shown in the screenshots supplied on December 8, 2026. The Udemy call-to-action opens a Udemy search for the instructor name because a direct instructor-profile URL was not supplied. The lifetime earnings figure from the screenshot is intentionally not displayed publicly.
+
+
+## Customer booking and service links
+The site now has a dedicated “Work with me” section with direct customer links to:
+- Upwork — freelance project delivery and consulting
+- Preply — trial lessons and coaching
+- Udemy — instructor profile and courses
+- LinkedIn — professional networking
+- Topmate — 1:1 consultations and mentoring
+These links are also repeated in the contact section for easy access.
